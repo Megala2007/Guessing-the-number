@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+h1{
+    font-family:'Lobster Two', cursive;
+} 
+
+*{
+    background-color:rgb(45, 6, 41);
+    color:white;
+    
+}
+
+#first{
+    text-align: center;
+    margin-top: 250px;   
+}
+
+.me:hover{
+    background-color: aqua;
+    color: purple;
+    
+}
+
+
+#second{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 250px;  
+}
+#sty{
+   color: aquamarine; 
+}
+#syt{
+    color:rgb(39, 100, 100);
+    font-size: 35px;
+}
+#syl{
+    color: aquamarine;
+}
+.il{
+    color: olive;
+}
+
+#third{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 250px;  
+}
+
+.vid{
+
+}
+
+#OO{
+    color: red;
+}
+
+#button{
+    font-size: 20px;
+    background-color: black;
+}
+#button:hover{
+    color: blue;
+}
+
+#four{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 250px;
+}
+#col{
+    background-color: white;
+    color: palevioletred;
+}
+#bton{
+    font-size: 20px;
+    background-color: black;
+
+}
+#bton:hover{
+    color:red;
+}
